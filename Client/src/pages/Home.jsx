@@ -1,10 +1,14 @@
 import React from 'react'
-import Navbar from '../Components/Navbar';
+import Navbar from '../components/Navbar';
+import Carousel from '../components/Carousel';
+import OurServices from '../components/ourservices';
 
 const Home = () => {
   return (
-    <div>
+    <div className='bg-gray-900'>
             <Navbar/>
+            <Carousel/>
+            <OurServices/>
     </div>
   )
 }
