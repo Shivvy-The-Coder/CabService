@@ -1,2 +1,4 @@
-# node module files 
+# node module files under Client folder
 ./Client/node_modules
+# node module files under Server folder
+./Server/node_modules

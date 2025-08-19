@@ -1,6 +1,5 @@
 import React from 'react'
 import Home from './pages/Home';
-import Navbar from './Components/Navbar';
 
 // QuickSand Font imports 
 import "@fontsource/quicksand/300.css";
